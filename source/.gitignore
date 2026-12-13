@@ -1,0 +1,14 @@
+build/
+dist/
+*.exe
+*.dll
+*.a
+*.zip
+*.gba
+*.sav
+*.srm
+*.eep
+*.state
+saves/
+gba_emu.ini
+*(1).*

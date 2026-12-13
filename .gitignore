@@ -1,0 +1,24 @@
+# Build output
+build/
+*.exe
+*.dll
+*.o
+*.a
+*.zip
+
+# ROMs, battery saves and save states: never commit
+*.gba
+*.sav
+*.srm
+*.eep
+*.state
+saves/
+
+# Runtime configuration (contains local paths)
+gba_emu.ini
+gba_emu.ini.*
+*.bak2
+*.rollbak
+
+# Unzip/sync duplicate copies
+*(1).*
