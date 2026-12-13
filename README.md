@@ -1,6 +1,6 @@
 # GBAEmu
 
-A lightweight, portable **Game Boy Advance emulator** written from scratch in **C11 + SDL3**, for Windows. It started as a Minish Cap-only project; it is now a general GBA emulator: load **any** `.gba` ROM.
+A lightweight, portable **Game Boy Advance emulator** written from scratch in **C11 + SDL3**, for Windows. At the moment, it only supports ***The Legend of Zelda: The Minish Cap***.
 
 > **Note:** No copyrighted ROMs or BIOS files are included or required. Supply your own legally dumped `.gba` ROM. The BIOS is emulated with a built-in HLE implementation.
 
@@ -9,7 +9,7 @@ A lightweight, portable **Game Boy Advance emulator** written from scratch in **
 1. Download `GBAEmu_Portable.zip` from the Releases page and unzip it anywhere.
 2. Copy your `.gba` ROMs into the `roms\` folder next to `GBAEmu.exe`.
 3. Double-click **`Start_GBAEmu.bat`**, choose **English / Italiano**, then choose your game.
-   - `Avvia_MinishCap.bat` (the old Italian launcher, now in English) does the same thing.
+  - `Avvia_MinishCap.bat` (the old Italian launcher, now in English) does the same thing.
 4. Or run `GBAEmu.exe` directly: a file picker opens when no ROM is loaded. You can also **drag & drop** a `.gba` file onto the window, or pass it on the command line: `GBAEmu.exe --lang it game.gba`.
 
 ## Saves layout
@@ -58,7 +58,7 @@ Copy `GBAEmu.exe` together with the DLLs produced by the build (`SDL3.dll`, `lib
 
 ## Compatibility and Limitations
 
-- Extensively tested with *The Legend of Zelda: The Minish Cap* (Europe); any other `.gba` ROM can be loaded, with automatic save-chip detection.
+- Currently only supports *The Legend of Zelda: The Minish Cap* (tested with the Europe release).
 - Flash saves are supported on a best-effort basis (standard 64 KiB / 128 KiB command sets); unusual third-party flash chips may not match exactly, and Flash support is not yet verified against a dumped FireRed image in this tree.
 - Save states are a single slot (F5/F8) and are version-locked to the build that wrote them.
 - The BIOS is HLE-emulated; no BIOS file is needed or supported.
@@ -76,7 +76,7 @@ MIT — see [LICENSE](LICENSE). No ROMs or BIOS files are included in this repos
 
 # Italiano
 
-**GBAEmu** è un emulatore portatile per **Game Boy Advance** (in precedenza creato solo per *The Minish Cap*, ora è generale: carica qualsiasi ROM `.gba`).
+**GBAEmu** è un emulatore portatile per **Game Boy Advance** che al momento supporta solo ***The Legend of Zelda: The Minish Cap***.
 
 - **Uso rapido:** scarica `GBAEmu_Portable.zip` dai Releases, scompatta la cartella, copia le tue ROM `.gba` nella cartella `roms\` e fai doppio clic su `Start_GBAEmu.bat`; scegli prima la lingua (**English / Italiano**) e poi il gioco. `Avvia_MinishCap.bat` (vecchio nome, ora in inglese) fa la stessa cosa.
 - **Salvataggi:** conservati per gioco nella cartella `saves\` accanto a `GBAEmu.exe`, in `saves\<Gioco>\` (`.sav` per EEPROM/Flash, `.srm` per SRAM, `.state` per i salvataggi di stato F5/F8); importabili dal menu `F1`. I salvataggi delle versioni precedenti accanto alla ROM vengono ancora caricati.
